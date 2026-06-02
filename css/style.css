@@ -1,0 +1,390 @@
+/* =========================
+   TRUE GENTLEMAN
+   Luxury Dark Theme
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+:root{
+    --gold:#d4af37;
+    --gold-light:#e5c76b;
+    --black:#0b0b0b;
+    --dark:#121212;
+    --card:#1a1a1a;
+    --text:#f5f5f5;
+    --gray:#9c9c9c;
+    --border:#2d2d2d;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--black);
+    color:var(--text);
+    font-family:'Inter',sans-serif;
+    min-height:100vh;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#000;
+    border-bottom:1px solid var(--border);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    color:var(--gold);
+    font-size:2rem;
+    font-weight:700;
+    font-family:'Cormorant Garamond',serif;
+    letter-spacing:2px;
+}
+
+nav{
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:var(--gold);
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    height:90vh;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,.55),
+    rgba(0,0,0,.65)
+    ),
+
+    url("https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1600&q=80");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.hero-content{
+    max-width:800px;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    font-family:'Cormorant Garamond',serif;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    color:#ddd;
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn,
+button{
+    background:var(--gold);
+    color:black;
+    border:none;
+    padding:14px 30px;
+    font-weight:600;
+    cursor:pointer;
+    border-radius:8px;
+    transition:.3s;
+    text-decoration:none;
+}
+
+.btn:hover,
+button:hover{
+    background:var(--gold-light);
+    transform:translateY(-2px);
+}
+
+/* =========================
+   COLLECTIONS
+========================= */
+
+.featured{
+    padding:80px 8%;
+}
+
+.featured h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:2.5rem;
+    font-family:'Cormorant Garamond',serif;
+}
+
+.collection-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.collection-card{
+    background:var(--card);
+    padding:60px 20px;
+    border:1px solid var(--border);
+    text-align:center;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.collection-card:hover{
+    border-color:var(--gold);
+    transform:translateY(-5px);
+}
+
+.collection-card h3{
+    color:var(--gold);
+}
+
+/* =========================
+   PRODUCTS
+========================= */
+
+.products-section{
+    padding:80px 8%;
+}
+
+.products-section h1{
+    text-align:center;
+    margin-bottom:40px;
+    font-family:'Cormorant Garamond',serif;
+    font-size:3rem;
+}
+
+.products-grid{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.product-card{
+    background:var(--card);
+    border-radius:15px;
+    overflow:hidden;
+    border:1px solid var(--border);
+    transition:.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-6px);
+    border-color:var(--gold);
+}
+
+.product-card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.product-card h3{
+    padding:15px;
+}
+
+.product-card p{
+    padding:0 15px;
+    color:var(--gray);
+}
+
+.product-card h4{
+    color:var(--gold);
+    padding:15px;
+}
+
+.product-card select{
+    width:90%;
+    margin:0 5%;
+    padding:10px;
+    background:#111;
+    color:white;
+    border:1px solid var(--border);
+}
+
+.product-card button{
+    width:90%;
+    margin:15px 5%;
+}
+
+/* =========================
+   PRODUCT DETAILS
+========================= */
+
+.product-detail{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    padding:80px 8%;
+}
+
+.product-image img{
+    width:100%;
+    border-radius:15px;
+}
+
+.product-info h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.product-info p{
+    margin-bottom:20px;
+    color:#ccc;
+}
+
+.product-info h2{
+    color:var(--gold);
+    margin-bottom:20px;
+}
+
+.product-info select{
+    width:200px;
+    padding:12px;
+    margin-bottom:20px;
+    background:#111;
+    color:white;
+}
+
+/* =========================
+   CART
+========================= */
+
+.cart-section{
+    padding:80px 8%;
+}
+
+.cart-section h1{
+    margin-bottom:30px;
+}
+
+.cart-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:var(--card);
+    margin-bottom:20px;
+    padding:20px;
+    border-radius:12px;
+}
+
+.cart-item-info{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+
+.cart-total{
+    margin-top:20px;
+    font-size:1.5rem;
+    color:var(--gold);
+}
+
+/* =========================
+   CHECKOUT
+========================= */
+
+.checkout-section{
+    max-width:700px;
+    margin:50px auto;
+    background:var(--card);
+    padding:40px;
+    border-radius:15px;
+}
+
+.checkout-section h1{
+    margin-bottom:30px;
+}
+
+.checkout-section form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.checkout-section input{
+    padding:14px;
+    border:1px solid var(--border);
+    background:#111;
+    color:white;
+    border-radius:8px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid var(--border);
+    color:#888;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero-content h1{
+        font-size:2.5rem;
+    }
+
+    .product-detail{
+        grid-template-columns:1fr;
+    }
+
+    .cart-item{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+    }
+}
